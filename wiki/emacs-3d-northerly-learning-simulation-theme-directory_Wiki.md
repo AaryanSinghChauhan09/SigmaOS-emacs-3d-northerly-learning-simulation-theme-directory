@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-northerly-learning-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D northerly learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
