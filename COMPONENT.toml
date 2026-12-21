@@ -7,7 +7,7 @@ description = "Emacs 3D northerly learning simulation theme directory — SigmaO
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-northerly-learning-simulation-theme-directory"]
 depends_on = []
 
 [maturity]
